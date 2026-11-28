@@ -1,5 +1,5 @@
-const CACHE = 'keihi-navi-v1.1.2:' + self.registration.scope;
-const ASSETS = ['./','./index.html','./styles.css','./app.js','./manifest.webmanifest','./icon.svg','./icon-192.png','./icon-512.png'];
+const CACHE = 'keihi-navi-v1.1.2-paw-header:' + self.registration.scope;
+const ASSETS = ['./','./index.html','./styles.css','./app.js','./manifest.webmanifest','./icon-paw-192.png','./icon-paw-512.png','./icon-paw-maskable-512.png'];
 const assetUrls = new Set(ASSETS.map(path => new URL(path, self.registration.scope).href));
 
 self.addEventListener('install', event => {
